@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pankarala Praveen Kumar — Portfolio</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#00bcd4}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#071027 0%, #081426 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1000px;margin:32px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c4dff);display:grid;place-items:center;font-weight:700;color:#082433}
+    h1{margin:0;font-size:1.4rem}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:0.95rem}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:24px;margin-top:22px}
+    .card{background:rgba(255,255,255,0.03);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+
+    .hero{padding:18px}
+    .hero h2{margin:0 0 10px}
+    .cta{display:inline-block;margin-top:12px;padding:8px 12px;border-radius:8px;background:var(--accent);color:#04292f;text-decoration:none;font-weight:600}
+
+    .projects{display:grid;gap:12px;margin-top:12px}
+    .project{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+    .project .meta{max-width:75%}
+    .project h3{margin:0;font-size:1rem}
+    .project p{margin:6px 0 0;color:var(--muted);font-size:0.92rem}
+
+    aside .profile{display:flex;flex-direction:column;gap:12px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:0.88rem;color:var(--muted)}
+
+    footer{text-align:center;margin:28px 0;color:var(--muted);font-size:0.9rem}
+
+    /* responsive */
+    @media (max-width:880px){
+      main{grid-template-columns:1fr;}
+      nav a{display:none}
+      .avatar{width:56px;height:56px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">PK</div>
+        <div>
+          <h1>Pankarala Praveen Kumar</h1>
+          <p class="lead">Frontend Developer • Java & SQL • Problem Solver</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="card hero">
+          <h2>Hi — I'm Praveen.</h2>
+          <p>I am passionate about building efficient, scalable, and accessible web and software solutions. I enjoy learning new technologies and applying them to solve real-world problems.</p>
+          <a class="cta" href="#contact">Get in touch</a>
+
+          <h3 style="margin-top:18px">Projects</h3>
+          <div id="projects" class="projects">
+
+            <article class="project">
+              <div class="meta">
+                <h3>DDOS Attack Detection</h3>
+                <p>Developed a decentralized system to detect DDoS attacks in IoT networks using federated learning. Built using full stack Java technology with focus on distributed data processing and security.</p>
+              </div>
+              <div style="font-size:0.9rem;color:var(--muted)">Java • SQL</div>
+            </article>
+
+            <article class="project">
+              <div class="meta">
+                <h3>Wound Image Classification</h3>
+                <p>Developed a deep learning model to classify wound images into categories (infected, healing, chronic) using Convolutional Neural Networks (CNNs) for feature extraction and classification.</p>
+              </div>
+              <div style="font-size:0.9rem;color:var(--muted)">Python • Deep Learning</div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3 id="about">About</h3>
+          <p style="color:var(--muted)">Bachelor of Science in Computer Science (Guru Nanak Institutions Technical Campus, 2021–2025, GPA 7.2/10). Demonstrated ability to deliver projects efficiently, staying updated with industry trends and passionate about frontend development, Java, and SQL.</p>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card profile">
+          <h3>Contact</h3>
+          <p style="color:var(--muted)"><strong>Email:</strong> <a href="mailto:praveenpankarala@gmail.com" style="color:var(--accent);text-decoration:none">praveenpankarala@gmail.com</a></p>
+          <p style="color:var(--muted)"><strong>Location:</strong> Hyderabad, India</p>
+          <p style="color:var(--muted)"><strong>Phone:</strong> 9346561243</p>
+          <p style="color:var(--muted)"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/praveen-kumar" target="_blank" style="color:var(--accent);text-decoration:none">linkedin.com/in/praveen-kumar</a></p>
+
+          <h4 style="margin-top:6px">Sk
+
